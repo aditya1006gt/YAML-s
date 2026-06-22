@@ -1,0 +1,8 @@
+"School":
+  - name: "Tarapore School"
+    location: "Mumbai"
+    students:
+      - name: "Alice"
+        age: 14
+      - name: "Bob"
+        age: 15

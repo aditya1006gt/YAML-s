@@ -1,0 +1,80 @@
+# Lists
+list1: [1, 2, 3, 4, 5]
+list2: !!seq
+  - "apple"
+  - "banana"
+  - "cherry"
+
+# sparse lists
+sparse_list:
+  - "first"
+  - "second"
+  - "third"
+  -
+  - "fifth"
+
+# JSON representation of the sparse list above would be:
+# {
+#   "sparse_list": [
+#     "first",
+#     "second",
+#     "third",
+#     null,
+#     "fifth"
+#   ]
+# }
+
+# Nested lists
+nested_list:
+  - 
+    - "item1"
+    - "item2"
+  - - "item3"
+    - "item4"
+
+# Map with lists
+map_with_lists:
+  fruits:
+    - "apple"
+    - "banana"
+  vegetables:
+    - "carrot"
+
+
+
+---
+
+
+
+# pairs example
+pairs_in_list:
+  - !!map
+    name: "John"
+    age: 30
+  - !!map
+    name: "Jane"
+    age: 25
+
+
+
+
+
+---
+
+
+
+
+# anchor and alias example
+defaults: &defaults
+  name: "Default Name"
+  age: 0
+
+person1:
+  <<: *defaults
+  name: "Alice" #overrides the default name
+  age: 28 #overrides the default age
+
+person2:
+  <<: *defaults
+  name: "Bob" #overrides the default name
+  # age is not specified, so it will use the default age of 0

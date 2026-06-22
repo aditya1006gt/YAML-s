@@ -1,0 +1,10 @@
+"apple":"A fruit that is typically red, green, or yellow in color"
+1:"banana"
+--- # used to separate different documents in a YAML file
+cities:
+  - "New Delhi"
+  - "Jharkhand" # spaces are important in YAML,
+ - "Mumbai" # <--- this is wrong indentation, it should be aligned with the other items in the list
+  - "Hyderabad"
+
+... # used to indicate the end of a YAML document

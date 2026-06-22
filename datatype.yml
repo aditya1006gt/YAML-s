@@ -1,0 +1,48 @@
+# String datatype
+string1: "Hello, World!"
+string2: 'This is a string with single quotes.'
+string3: "This string contains a newline character.\nSee?"
+string4: without_quotes
+
+# multiline string
+multiline_string: |
+  This is a multiline string.
+  It can span multiple lines.
+  Each line is preserved as is.
+
+# single line in multiline format
+single_line_multiline: >
+  This is a single line string
+  that is written in a multiline format.
+  It will be folded into a single line.
+
+---
+
+# Integer datatype
+integer1: 42
+integer2: -7
+integer3: 0
+
+---
+
+# Boolean datatype
+boolean1: true
+boolean2: false
+boolean3: yes # y, Y, Yes, YES, TRUE, True, TRUE are also valid boolean values
+boolean4: no  # n, No, NO, FALSE, False, FALSE are also valid boolean values
+
+---
+
+# specify the data types
+explicit_string: !!str 12345
+explicit_integer: !!int "12345"
+explicit_boolean: !!bool "true"
+
+# array of different data types
+mixed_array:
+  - "A string"
+  - 12345
+  - true
+  - !!str 67890
+  - !!int "67890"
+  - !!bool "false"
