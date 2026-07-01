@@ -1,0 +1,7 @@
+# yaml me spaces important hote hain, isliye dhyan rakhein ki indentation sahi ho.
+# tab = 4 spaces ke barabar hota hai, lekin yaml me tab ka use nahi karna chahiye.
+# 2 spaces ka use karna recommended hai.
+
+# Yaml file me key-value pairs ko define karne ke liye colon (:) ka use hota hai.
+
+
